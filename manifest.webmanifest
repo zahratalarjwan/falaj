@@ -1,0 +1,20 @@
+{
+  "name": "فلجي - إدارة ردة الفلج",
+  "short_name": "فلجي",
+  "description": "إدارة ردة الفلج، التنبيهات، المشاركة، والتقويم.",
+  "start_url": "/falaj_preview.html",
+  "scope": "/",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar-OM",
+  "background_color": "#f3ecdf",
+  "theme_color": "#2f6544",
+  "icons": [
+    {
+      "src": "/icons/falaj-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
