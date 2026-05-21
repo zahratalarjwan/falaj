@@ -1,0 +1,1 @@
+let d=JSON.parse(localStorage.getItem('falaj')||'[]');function r(){list.innerHTML=d.map(v=>`<div>${v.name} ${v.time}</div>`).join('')} function add(){d.push({name:name.value,time:time.value});localStorage.setItem('falaj',JSON.stringify(d));r()} r();
